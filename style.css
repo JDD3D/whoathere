@@ -1,0 +1,143 @@
+.boogaloo-regular {
+  font-family: "Boogaloo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 5px 0px rgba(0, 0, 0, 0.226);
+}
+.varela-round-regular {
+  font-family: "Varela Round", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+}
+.caveat-brush-regular {
+  font-family: "Caveat Brush", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.marhey {
+  font-family: "Marhey", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+.merienda {
+  font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+html {
+    font-family: 'Merienda', cursive;
+    color: rgb(0, 0, 0);
+    background-color: rgb(207, 207, 207);
+    height: 100%;
+    min-height: 100%;
+    font-weight: 900;
+}
+
+footer {
+    display: flex;
+    gap: 5px;
+    padding: 5px 20px;
+    background-image: linear-gradient(to right, #FF9A56, #FFFFFF, #D162A4 );
+    outline: 10px solid #FFFFFF;
+    align-items: center;
+    flex-direction: row;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+.header {
+    display: flex;
+    gap: 5px;
+    padding: 5px 20px;
+    background-image: linear-gradient(to right, #D52D00,#EF7627,#FF9A56,#FFFFFF,#D162A4,#B55690,#A30262);
+    outline: 10px solid white;
+    align-items: center;
+    flex-direction: row;
+}
+.header-text {
+    text-shadow: 2px 1px 0px rgb(107, 107, 107);
+    text-decoration: none;
+    padding: 5px 100px;
+    font-size: 2.2rem;
+    background-color: white;
+    border-radius: 40px;
+    padding: 0.2rem 1rem;
+}
+a {
+
+}
+
+.button:hover, .button:active {
+    filter: brightness(0.9);
+    background-color: #FF9A56;
+    box-shadow: 0 9px 0px 0.5px rgb(180, 180, 180);
+}
+.button {
+  background-color: white;
+  border: none;
+  color: black;
+  padding: 0.2rem 1rem;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 20px;
+  display: inherit;
+  justify-content: flex-end;
+  box-shadow: 0 4px 0px 1px rgb(180, 180, 180);
+  transition-duration: 0.4s;
+  text-decoration: none;
+}
+.button-select {
+  background-color: #FF9A56;
+  border: none;
+  color: black;
+  padding: 0.2rem 1rem;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 20px;
+  display: inherit;
+  justify-content: flex-end;
+  box-shadow: 0 4px 0px 1px rgb(180, 180, 180);
+  transition-duration: 0.4s;
+  text-decoration: none;
+}
+.button-header {
+  background-color: white;
+  border: none;
+  color: black;
+  padding: 0.2rem 1rem;
+  font-weight: bold;
+  font-size: 2.2rem;
+  cursor: pointer;
+  border-radius: 40px;
+  display: inherit;
+  justify-content: flex-end;
+  transition-duration: 0.4s;
+  text-decoration: none;
+  text-shadow: 2px 1px 0px rgb(107, 107, 107);
+}
+.bigbox {
+    padding: 3rem;
+    padding-right: 5rem;
+    padding-left: 5rem;
+    background-clip: content-box;
+    display: flex;
+    background-color: white;
+    border-top-left-radius: 135px 100px;
+    border-top-right-radius: 120px 100px;
+    border-bottom-left-radius: 120px 100px;
+    border-bottom-right-radius: 120px 100px;
+    font-size: 2rem;
+    max-width: 110rem;
+    justify-content: center; 
+    align-items: center;
+    margin-inline: auto;
+}
+.insta {
+
+}
